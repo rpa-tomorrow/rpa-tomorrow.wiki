@@ -1,5 +1,3 @@
-#Meeting 1
-
 - 3x use cases, email/chatbot/os-instructions? (Prio 1)
 - Prestudy/sandbox, "automate the boring stuff" (Prio 2)
 - Python lib, cellcode
