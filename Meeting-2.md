@@ -5,6 +5,7 @@
     - Linux 
     - Google calendar
     - Curl/Tokens for sending data 
+    - English and transition to Swedish 
 - Interface
     - Terminal (Primarily)
     - GUI
